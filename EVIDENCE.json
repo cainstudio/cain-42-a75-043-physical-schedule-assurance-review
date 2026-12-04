@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-043",
+ "product": "Physical Schedule Assurance Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "PROPOSED",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-043, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "a08f7777316d7b9cb0a2f9b0b4e8e4a2037ec81a01d6e64f2d87e07024c8d9ce",
+   "bytes": 9064
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "4b440fd388d53a288e26334d936f6c8c8f68f2c2276666d6ccdfdb9bad9f1132",
+   "bytes": 764
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "4e633b3751b1f133e16d413625a11c11ad76bfce47066de11b66d473a7ca67f7",
+   "bytes": 1829
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "42b56819c384c1b73c2c476b8112f533d4affc1597757538c0e17156383e90ca",
+   "bytes": 554
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "59f0d1a6f593539a22251925688d14f486b555c6fc487b7f56bcb333c5227e66",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "69e42971e5187142326d777faa04cbe495afc9789f9c073ee1e00df08d6da2dd",
+   "bytes": 864
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "35c8f800d2f21a7e529e21ff7647d949585e5374d282a001dfa7c3fd52433a8e",
+   "bytes": 5727
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "28230029e53c39a6eabc9987df24627a0f40af65cd412165f5f5bf9f2326a44d",
+   "bytes": 9041
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
